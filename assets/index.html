@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="dark">
+<title>HMZ 5G</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="shell">
+<header>
+<div class="brand" dir="ltr"><svg viewBox="0 0 42 38" fill="currentColor"><path d="M9 5h8l-3 12 13-6 2-8h8l-8 32h-8l3.6-14.4-13 6L9.5 35h-8z"/><path d="M18 5h7l-1.6 6.6-8 3.8z" opacity=".52"/></svg>HMZ<span>5G</span></div>
+<div class="tools"><button id="sims" data-do="sims"></button><button class="round" data-do="refresh" id="refresh"></button></div>
+</header>
+<main id="root"></main>
+<div class="signature" dir="ltr">Powered by <strong>HMZ</strong></div>
+</div>
+<nav id="nav"></nav>
+<div id="shade" hidden><section id="sheet" role="dialog" aria-modal="true" aria-labelledby="modalName"></section></div>
+<div aria-live="polite" id="toast"></div>
+<script src="app.js"></script>
+</body></html>
